@@ -63,3 +63,9 @@ docs/
 # Antigravity ignore file
 .antigravityignore
 config.bat
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+.env.*.local
+*.orc
+init
+debug_api.json
